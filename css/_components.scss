@@ -1,0 +1,50 @@
+@use "base" as *;
+.button-primary {
+  padding: 10px 5px;
+  border: 1px solid $color-dark;
+  border-radius: 10px;
+  font-weight: $font-weight-bold;
+  font-size: $font-size-sm;
+  background-color: $color-secondary;
+  color: $color-text-primary;
+  cursor: pointer;
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    background-color: #ff6b6b;
+  }
+}
+.button-secondary {
+  padding: 10px 5px;
+  border: 1px solid $color-light;
+  border-radius: 10px;
+  font-weight: $font-weight-bold;
+  font-size: $font-size-sm;
+  background-color: $color-primary;
+  color: $color-text-primary;
+  cursor: pointer;
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    background-color: #ff6b6b;
+  }
+}
+.input-primary {
+  max-width: 150px;
+  background-color: rgb(222, 200, 92, 0.3);
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+button,
+.icon {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.5s forwards;
+  transition: all 0.7s ease;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,111 @@
+// Tipografia
+$font-primary: "Times New Roman", Times, serif;
+
+// Tamaños de fuente
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 20px;
+$font-size-xl: 32px;
+
+// Pesos tipográficos
+$font-weight-regular: 400;
+$font-weight-bold: 700;
+
+// Paleta principal
+$color-primary: #f87424;
+$color-secondary: #dec85c;
+$color-dark: #c9812e;
+$color-light: #fcedee;
+
+// Texto
+$color-text-primary: #212121;
+$color-text-secondary: #757575;
+$color-text-inverse: #ffffff;
+
+// Breakpoints
+$breakpoint-phone: 480px;
+$breakpoint-tablet: 780px;
+$breakpoint-desktop: 1200px;
+
+//mixins
+@mixin centerPage() {
+  width: 80%;
+  height: auto;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding-top: 2rem;
+}
+@mixin phone($breakpoint-phone) {
+  @media (max-width: $breakpoint-phone) {
+    @content;
+  }
+}
+
+@mixin tablet($breakpoint-tablet) {
+  @media (max-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop($breakpoint-desktop) {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+/* Reset CSS básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative;
+  font-family: $font-primary;
+}
+
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+i {
+  cursor: pointer;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+.body__child {
+  width: 100%;
+  display: grid;
+  min-height: 100dvh;
+  grid-template-rows: auto 1fr auto;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  background-color: $color-light;
+}

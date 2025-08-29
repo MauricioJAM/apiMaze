@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <script
+      src="https://kit.fontawesome.com/a217ab8d37.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/index.js" defer></script>
+    <title>MarketList || Home</title>
+  </head>
+  <body>
+    <div class="body__child">
+      <div class="hero">
+        <img src="img/hero_img.png" alt="Hero image" class="hero__bg" />
+        <header class="header">
+          <i>
+            <img
+              src="img/logo.svg"
+              alt="Logo de MarketList"
+              class="header__logo"
+            />
+          </i>
+
+          <nav class="header__nav">
+            <a href="index.html">Inicio</a>
+            <a href="list.html"
+              ><i class="fa-solid fa-list-check header__nav--icon"></i
+            ></a>
+          </nav>
+        </header>
+        <div class="search">
+          <h1 class="search__title">
+            Descubre recetas irresistibles con lo que ya tienes y descarga tu
+            lista personalizada al instante
+          </h1>
+          <input
+            type="text"
+            id="search__input"
+            placeholder="Ej. apples, flour, sugar"
+          />
+          <button id="search__btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+
+      <main class="main">
+        <section class="results"></section>
+      </main>
+      <footer class="footer">
+        <div class="footer__content">
+          <div class="footer__logo">
+            <img src="img/logo.svg" alt="Logo de MarketList" />
+          </div>
+          <div class="footer__links">
+            <a href="index.html">Inicio</a>
+            <a href="list.html">Mercado</a>
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Contacto</a>
+          </div>
+          <div class="footer__copy">
+            <p>&copy; 2025 ListList. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
